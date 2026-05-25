@@ -1,6 +1,13 @@
+# Copyright 2025 - QUADIT (https://www.quadit.mx)
+# License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl.html).
+
 {
     'name': 'Solicitudes Internas',
-    'version': '1.0',
+    'version': '19.0.0.1',
+    'author': 'QUADIT',
+    'contributors': ['DavidRodríguez <david.arc.808@gmail.com',],
+    'website': 'https://www.quadit.mx',
+    'license': 'LGPL-3',
     'category': 'Human Resources',
     'depends': ['base', 'hr', 'mail'], 
     'data': [
@@ -14,3 +21,4 @@
     'installable': True,
     'application': True,
 }
+
