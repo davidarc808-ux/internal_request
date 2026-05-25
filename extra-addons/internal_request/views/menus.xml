@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_internal_request" model="ir.actions.act_window">
+        <field name="name">Solicitudes Internas</field>
+        <field name="res_model">internal.request</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Crea tu primera solicitud interna
+            </p>
+        </field>
+    </record>
+
+    <menuitem id="menu_internal_request_root" 
+              name="Solicitudes"/>
+
+    <menuitem id="menu_internal_request_main" 
+              name="Mis Solicitudes" 
+              parent="menu_internal_request_root" 
+              action="action_internal_request"/>
+</odoo>

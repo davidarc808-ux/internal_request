@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_internal_request_user" model="res.groups">
+        <field name="name">Usuario Basico</field>
+    </record>
+
+    <record id="group_internal_request_manager" model="res.groups">
+        <field name="name">Responsable Manager</field>
+        <field name="implied_ids" eval="[(4, ref('group_internal_request_user'))]"/>
+    </record>
+</odoo>
